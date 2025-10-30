@@ -1,0 +1,1049 @@
+{
+  "$schema": "https://zed.dev/schema/icon_themes/v0.3.0.json",
+  "name": "Studio Icons",
+  "author": "jtlowe (original), converted for Zed",
+  "themes": [
+    {
+      "name": "Studio Icons Dark",
+      "appearance": "dark",
+      "directory_icons": {
+        "collapsed": "./icons/Folder_16x_inverse.svg",
+        "expanded": "./icons/FolderOpen_16x_inverse.svg"
+      },
+      "named_directory_icons": {
+        "properties": {
+          "collapsed": "./icons/Property_16x_inverse.svg",
+          "expanded": "./icons/Property_16x_inverse.svg"
+        },
+        "references": {
+          "collapsed": "./icons/Reference_16x_inverse.svg",
+          "expanded": "./icons/Reference_16x_inverse.svg"
+        },
+        "rootFolder": {
+          "collapsed": "./icons/SpecialFolder_16x_inverse.svg",
+          "expanded": "./icons/SpecialFolderOpen_16x_inverse.svg"
+        },
+        "wwwroot": {
+          "collapsed": "./icons/WebFolder_16x_inverse.svg",
+          "expanded": "./icons/WebFolderOpen_16x_inverse.svg"
+        }
+      },
+      "file_stems": {
+        "mak": "makefile-inverse",
+        "make": "makefile-inverse",
+        "makefile": "makefile-inverse",
+        "package.json": "nodejs-inverse",
+        "androidmanifest.xml": "androidfile-inverse",
+        "license": "certificate-inverse",
+        "license.md": "certificate-inverse",
+        "license.md.rendered": "certificate-inverse",
+        "license.txt": "certificate-inverse",
+        ".editorconfig": "configurationfile-inverse",
+        "dub.sdl": "cppatlwebservice-inverse",
+        ".gitignore": "gitlogo-inverse",
+        ".gitconfig": "gitlogo-inverse",
+        ".gitattributes": "gitlogo-inverse",
+        ".gitmodules": "gitlogo-inverse",
+        ".gitkeep": "gitlogo-inverse",
+        ".jscsrc": "jsonscript-inverse",
+        ".jshintrc": "jsonscript-inverse",
+        ".babelrc": "jsonscript-inverse",
+        "CMakeLists.txt": "makefile-inverse",
+        "cmakelists.txt": "makefile-inverse",
+        "gnumakefile": "makefile-inverse",
+        "web.debug.config": "nextdocument-inverse",
+        "web.release.config": "nextdocument-inverse",
+        ".jshintignore": "settingsfile-inverse",
+        "procfile": "settingsfile-inverse",
+        ".buildignore": "settingsfile-inverse",
+        "tsconfig.json": "ts-filesenode-inverse",
+        "tslint.json": "ts-filesenode-inverse"
+      },
+      "file_suffixes": {
+        "c": "cfile-color-inverse",
+        "cmake": "makefile-inverse",
+        "make": "makefile-inverse",
+        "mk": "makefile-inverse",
+        "pdf": "pdffile-inverse",
+        "indd": "adobeindesign-inverse",
+        "indl": "adobeindesign-inverse",
+        "indt": "adobeindesign-inverse",
+        "inml": "adobeindesign-inverse",
+        "ai": "adobeillustrator-inverse",
+        "psb": "adobephotoshop-inverse",
+        "psd": "adobephotoshop-inverse",
+        "exe": "application-inverse",
+        "aac": "audioon-inverse",
+        "mp3": "audioon-inverse",
+        "flac": "audioon-inverse",
+        "m4a": "audioon-inverse",
+        "wma": "audioon-inverse",
+        "aiff": "audioon-inverse",
+        "asp": "aspxfile-inverse",
+        "aspx": "aspxfile-inverse",
+        "asm": "assemblersourcefile-inverse",
+        "s": "assemblersourcefile-inverse",
+        "styl": "buildstyle-inverse",
+        "cc": "cfile-color-inverse",
+        "cpp": "cpp-inverse",
+        "cxx": "cpp-inverse",
+        "h": "cppheaderfile-inverse",
+        "hpp": "cppheaderfile-inverse",
+        "cs": "cs-inverse",
+        "csx": "cs-inverse",
+        "cert": "certificate-inverse",
+        "cer": "certificate-inverse",
+        "crt": "certificate-inverse",
+        "config": "configurationfile-inverse",
+        "conf": "configurationfile-inverse",
+        "cmd": "console-inverse",
+        "sh": "console-inverse",
+        "bat": "console-inverse",
+        "ps1": "console-inverse",
+        "vcxproj": "cppapplication-inverse",
+        "csproj": "csapplication-inverse",
+        "cur": "cursorfile-inverse",
+        "sql": "database-inverse",
+        "mdb": "database-inverse",
+        "sqlite": "database-inverse",
+        "pdb": "database-inverse",
+        "vsix": "extension-inverse",
+        "manifest": "extensionmanagermanifest-inverse",
+        "resx": "filegroup-inverse",
+        "fs": "fs-inverse",
+        "fsproj": "fsapplication-inverse",
+        "woff": "font-inverse",
+        "woff2": "font-inverse",
+        "ttf": "font-inverse",
+        "eot": "font-inverse",
+        "suit": "font-inverse",
+        "otf": "font-inverse",
+        "bmap": "font-inverse",
+        "fnt": "font-inverse",
+        "odttf": "font-inverse",
+        "ttc": "font-inverse",
+        "font": "font-inverse",
+        "fonts": "font-inverse",
+        "sui": "font-inverse",
+        "ntf": "font-inverse",
+        "mrf": "font-inverse",
+        "htm": "htmlfile-inverse",
+        "html": "htmlfile-inverse",
+        "ico": "image-inverse",
+        "png": "image-inverse",
+        "jpeg": "image-inverse",
+        "jpg": "image-inverse",
+        "gif": "image-inverse",
+        "svg": "image-inverse",
+        "tif": "image-inverse",
+        "tiff": "image-inverse",
+        "ami": "image-inverse",
+        "apx": "image-inverse",
+        "bmp": "image-inverse",
+        "bpg": "image-inverse",
+        "brk": "image-inverse",
+        "dds": "image-inverse",
+        "dng": "image-inverse",
+        "eps": "image-inverse",
+        "exr": "image-inverse",
+        "fpx": "image-inverse",
+        "gbr": "image-inverse",
+        "img": "image-inverse",
+        "jbig2": "image-inverse",
+        "jb2": "image-inverse",
+        "jng": "image-inverse",
+        "jxr": "image-inverse",
+        "pbm": "image-inverse",
+        "pgf": "image-inverse",
+        "pic": "image-inverse",
+        "raw": "image-inverse",
+        "webp": "image-inverse",
+        "map": "imagemapfile-inverse",
+        "jade": "jadescript-inverse",
+        "jar": "jarfile-inverse",
+        "java": "javafile-inverse",
+        "jsp": "javafile-inverse",
+        "coffee": "jscoffeescript-inverse",
+        "json": "jsonscript-inverse",
+        "graphql": "jsonscript-inverse",
+        "js": "jsscript-inverse",
+        "ejs": "jsscript-inverse",
+        "esx": "jsscript-inverse",
+        "jsx": "jsxscript-inverse",
+        "pub": "key-inverse",
+        "key": "key-inverse",
+        "pem": "key-inverse",
+        "asc": "key-inverse",
+        "less": "lessstylesheet-inverse",
+        "lib": "library-inverse",
+        "bib": "library-inverse",
+        "lock": "lock-inverse",
+        "ics": "mail-inverse",
+        "mailmap": "mail-inverse",
+        "nmake": "makefile-inverse",
+        "master": "masterpage-inverse",
+        "webm": "media-inverse",
+        "mkv": "media-inverse",
+        "flv": "media-inverse",
+        "f4v": "media-inverse",
+        "vob": "media-inverse",
+        "ogv": "media-inverse",
+        "ogg": "media-inverse",
+        "gifv": "media-inverse",
+        "avi": "media-inverse",
+        "mov": "media-inverse",
+        "qt": "media-inverse",
+        "wmv": "media-inverse",
+        "yuv": "media-inverse",
+        "rm": "media-inverse",
+        "rmvb": "media-inverse",
+        "mp4": "media-inverse",
+        "m4v": "media-inverse",
+        "mpg": "media-inverse",
+        "mp2": "media-inverse",
+        "mpeg": "media-inverse",
+        "mpe": "media-inverse",
+        "mpv": "media-inverse",
+        "m2v": "media-inverse",
+        "accdb": "officeaccess2013logo-inverse",
+        "accda": "officeaccess2013logo-inverse",
+        "accde": "officeaccess2013logo-inverse",
+        "xsl": "xslttransformfile-inverse",
+        "xsls": "officeexcel2013logo-inverse",
+        "ppt": "officepowerpoint2013logo-inverse",
+        "pptx": "officepowerpoint2013logo-inverse",
+        "mpd": "officeproject2013logo-inverse",
+        "mpp": "officeproject2013logo-inverse",
+        "mpt": "officeproject2013logo-inverse",
+        "vsd": "officevisio2013logo-inverse",
+        "vsdx": "officevisio2013logo-inverse",
+        "doc": "officeword2013logo-inverse",
+        "docx": "officeword2013logo-inverse",
+        "cshtml": "parameter-inverse",
+        "razor": "parameter-inverse",
+        "php": "phpfile-inverse",
+        "properties": "property-inverse",
+        "prop": "property-inverse",
+        "props": "property-inverse",
+        "pug": "pugscript-inverse",
+        "py": "py-inverse",
+        "rb": "rb-filesenode-inverse",
+        "rs": "rustfile-inverse",
+        "rlib": "rustfile-inverse",
+        "sass": "sassstylesheet-inverse",
+        "scss": "sassstylesheet-inverse",
+        "settings": "settings-inverse",
+        "asax": "settingsfile-inverse",
+        "ini": "settingsfile-inverse",
+        "dlc": "settingsfile-inverse",
+        "dll": "settingsfile-inverse",
+        "toml": "settingsfile-inverse",
+        "sitemap": "sitemapfile-inverse",
+        "css": "stylesheet-inverse",
+        "ts": "ts-filesenode-inverse",
+        "tsx": "ts-filesenode-inverse",
+        "d.ts": "ts-filesenode-inverse",
+        "xlsx": "table-inverse",
+        "xls": "table-inverse",
+        "csv": "table-inverse",
+        "txt": "text-inverse",
+        "rtf": "text-inverse",
+        "md": "textfile-inverse",
+        "md.rendered": "textfile-inverse",
+        "vbproj": "vbapplication-inverse",
+        "vdi": "virtualmachine-inverse",
+        "vbox": "virtualmachine-inverse",
+        "vbox-prev": "virtualmachine-inverse",
+        "vscodeignore": "visualstudiosettingfile-inverse",
+        "suo": "visualstudiosettingfile-inverse",
+        "sln": "visualstudiosettingfile-inverse",
+        "asmx": "webservice-inverse",
+        "url": "weburl-inverse",
+        "ascx": "webusercontrol-inverse",
+        "xml": "xmlfile-inverse",
+        "dtd": "xmlfile-inverse",
+        "iml": "xmlfile-inverse",
+        "vsixmanifest": "xmlfile-inverse",
+        "xquery": "xmlfile-inverse",
+        "xsd": "xmlschema-inverse",
+        "zip": "zipfile-inverse",
+        "tar": "zipfile-inverse",
+        "gz": "zipfile-inverse",
+        "xz": "zipfile-inverse",
+        "bzip2": "zipfile-inverse",
+        "7z": "zipfile-inverse",
+        "rar": "zipfile-inverse",
+        "tgz": "zipfile-inverse"
+      },
+      "file_icons": {
+        "default": {
+          "path": "./icons/Document_16x_inverse.svg"
+        },
+        "cfile-color-inverse": {
+          "path": "./icons/CFile_16x_color_inverse.svg"
+        },
+        "makefile-inverse": {
+          "path": "./icons/MakeFile_16x_inverse.svg"
+        },
+        "pdffile-inverse": {
+          "path": "./icons/PDFFile_16x_inverse.svg"
+        },
+        "adobeindesign-inverse": {
+          "path": "./icons/AdobeIndesign_16x_inverse.svg"
+        },
+        "adobeillustrator-inverse": {
+          "path": "./icons/AdobeIllustrator_16x_inverse.svg"
+        },
+        "adobephotoshop-inverse": {
+          "path": "./icons/AdobePhotoshop_16x_inverse.svg"
+        },
+        "application-inverse": {
+          "path": "./icons/Application_16x_inverse.svg"
+        },
+        "audioon-inverse": {
+          "path": "./icons/AudioOn_16x_inverse.svg"
+        },
+        "aspxfile-inverse": {
+          "path": "./icons/ASPXFile_16x_inverse.svg"
+        },
+        "assemblersourcefile-inverse": {
+          "path": "./icons/AssemblerSourceFile_16x_inverse.svg"
+        },
+        "buildstyle-inverse": {
+          "path": "./icons/BuildStyle_16x_inverse.svg"
+        },
+        "cpp-inverse": {
+          "path": "./icons/CPP_16x_inverse.svg"
+        },
+        "cppheaderfile-inverse": {
+          "path": "./icons/CPPHeaderFile_16x_inverse.svg"
+        },
+        "cs-inverse": {
+          "path": "./icons/CS_16x_inverse.svg"
+        },
+        "certificate-inverse": {
+          "path": "./icons/Certificate_16x_inverse.svg"
+        },
+        "configurationfile-inverse": {
+          "path": "./icons/ConfigurationFile_16x_inverse.svg"
+        },
+        "console-inverse": {
+          "path": "./icons/Console_16x_inverse.svg"
+        },
+        "cppapplication-inverse": {
+          "path": "./icons/CPPApplication_16x_inverse.svg"
+        },
+        "csapplication-inverse": {
+          "path": "./icons/CSApplication_16x_inverse.svg"
+        },
+        "cursorfile-inverse": {
+          "path": "./icons/CursorFile_16x_inverse.svg"
+        },
+        "database-inverse": {
+          "path": "./icons/Database_16x_inverse.svg"
+        },
+        "extension-inverse": {
+          "path": "./icons/Extension_16x_inverse.svg"
+        },
+        "extensionmanagermanifest-inverse": {
+          "path": "./icons/ExtensionManagerManifest_16x_inverse.svg"
+        },
+        "filegroup-inverse": {
+          "path": "./icons/FileGroup_16x_inverse.svg"
+        },
+        "fs-inverse": {
+          "path": "./icons/FS_16x_inverse.svg"
+        },
+        "fsapplication-inverse": {
+          "path": "./icons/FSApplication_16x_inverse.svg"
+        },
+        "font-inverse": {
+          "path": "./icons/Font_16x_inverse.svg"
+        },
+        "htmlfile-inverse": {
+          "path": "./icons/HTMLFile_16x_inverse.svg"
+        },
+        "image-inverse": {
+          "path": "./icons/Image_16x_inverse.svg"
+        },
+        "imagemapfile-inverse": {
+          "path": "./icons/ImageMapFile_16x_inverse.svg"
+        },
+        "jadescript-inverse": {
+          "path": "./icons/JADEScript_16x_inverse.svg"
+        },
+        "jarfile-inverse": {
+          "path": "./icons/JARFile_16x_inverse.svg"
+        },
+        "javafile-inverse": {
+          "path": "./icons/JavaFile_16x_inverse.svg"
+        },
+        "jscoffeescript-inverse": {
+          "path": "./icons/JSCoffeeScript_16x_inverse.svg"
+        },
+        "jsonscript-inverse": {
+          "path": "./icons/JSONScript_16x_inverse.svg"
+        },
+        "jsscript-inverse": {
+          "path": "./icons/JSScript_16x_inverse.svg"
+        },
+        "jsxscript-inverse": {
+          "path": "./icons/JSXScript_16x_inverse.svg"
+        },
+        "key-inverse": {
+          "path": "./icons/Key_16x_inverse.svg"
+        },
+        "lessstylesheet-inverse": {
+          "path": "./icons/LessStyleSheet_16x_inverse.svg"
+        },
+        "library-inverse": {
+          "path": "./icons/Library_16x_inverse.svg"
+        },
+        "lock-inverse": {
+          "path": "./icons/Lock_16x_inverse.svg"
+        },
+        "mail-inverse": {
+          "path": "./icons/Mail_16x_inverse.svg"
+        },
+        "masterpage-inverse": {
+          "path": "./icons/MasterPage_16x_inverse.svg"
+        },
+        "media-inverse": {
+          "path": "./icons/Media_16x_inverse.svg"
+        },
+        "officeaccess2013logo-inverse": {
+          "path": "./icons/OfficeAccess2013Logo_16x_inverse.svg"
+        },
+        "xslttransformfile-inverse": {
+          "path": "./icons/XSLTTransformFile_16x_inverse.svg"
+        },
+        "officeexcel2013logo-inverse": {
+          "path": "./icons/OfficeExcel2013Logo_16x_inverse.svg"
+        },
+        "officepowerpoint2013logo-inverse": {
+          "path": "./icons/OfficePowerPoint2013Logo_16x_inverse.svg"
+        },
+        "officeproject2013logo-inverse": {
+          "path": "./icons/OfficeProject2013Logo_16x_inverse.svg"
+        },
+        "officevisio2013logo-inverse": {
+          "path": "./icons/OfficeVisio2013Logo_16x_inverse.svg"
+        },
+        "officeword2013logo-inverse": {
+          "path": "./icons/OfficeWord2013Logo_16x_inverse.svg"
+        },
+        "parameter-inverse": {
+          "path": "./icons/Parameter_16x_inverse.svg"
+        },
+        "phpfile-inverse": {
+          "path": "./icons/PHPFile_16x_inverse.svg"
+        },
+        "property-inverse": {
+          "path": "./icons/Property_16x_inverse.svg"
+        },
+        "pugscript-inverse": {
+          "path": "./icons/PugScript_16x_inverse.svg"
+        },
+        "py-inverse": {
+          "path": "./icons/PY_16x_inverse.svg"
+        },
+        "rb-filesenode-inverse": {
+          "path": "./icons/RB_FileSENode_16x_inverse.svg"
+        },
+        "rustfile-inverse": {
+          "path": "./icons/RustFile_16x_inverse.svg"
+        },
+        "sassstylesheet-inverse": {
+          "path": "./icons/SassStyleSheet_16x_inverse.svg"
+        },
+        "settings-inverse": {
+          "path": "./icons/Settings_16x_inverse.svg"
+        },
+        "settingsfile-inverse": {
+          "path": "./icons/SettingsFile_16x_inverse.svg"
+        },
+        "sitemapfile-inverse": {
+          "path": "./icons/SitemapFile_16x_inverse.svg"
+        },
+        "stylesheet-inverse": {
+          "path": "./icons/StyleSheet_16x_inverse.svg"
+        },
+        "ts-filesenode-inverse": {
+          "path": "./icons/TS_FileSENode_16x_inverse.svg"
+        },
+        "table-inverse": {
+          "path": "./icons/Table_16x_inverse.svg"
+        },
+        "text-inverse": {
+          "path": "./icons/Text_16x_inverse.svg"
+        },
+        "textfile-inverse": {
+          "path": "./icons/TextFile_16x_inverse.svg"
+        },
+        "vbapplication-inverse": {
+          "path": "./icons/VBApplication_16x_inverse.svg"
+        },
+        "virtualmachine-inverse": {
+          "path": "./icons/VirtualMachine_16x_inverse.svg"
+        },
+        "visualstudiosettingfile-inverse": {
+          "path": "./icons/VisualStudioSettingFile_16x_inverse.svg"
+        },
+        "webservice-inverse": {
+          "path": "./icons/WebService_16x_inverse.svg"
+        },
+        "weburl-inverse": {
+          "path": "./icons/WebURL_16x_inverse.svg"
+        },
+        "webusercontrol-inverse": {
+          "path": "./icons/WebUserControl_16x_inverse.svg"
+        },
+        "xmlfile-inverse": {
+          "path": "./icons/XMLFile_16x_inverse.svg"
+        },
+        "xmlschema-inverse": {
+          "path": "./icons/XMLSchema_16x_inverse.svg"
+        },
+        "zipfile-inverse": {
+          "path": "./icons/ZipFile_16x_inverse.svg"
+        },
+        "nodejs-inverse": {
+          "path": "./icons/NodeJS_16x_inverse.svg"
+        },
+        "androidfile-inverse": {
+          "path": "./icons/AndroidFile_16x_inverse.svg"
+        },
+        "cppatlwebservice-inverse": {
+          "path": "./icons/CPPATLWebService_16x_inverse.svg"
+        },
+        "gitlogo-inverse": {
+          "path": "./icons/GitLogo_16x_inverse.svg"
+        },
+        "nextdocument-inverse": {
+          "path": "./icons/NextDocument_16x_inverse.svg"
+        }
+      }
+    },
+    {
+      "name": "Studio Icons Light",
+      "appearance": "light",
+      "directory_icons": {
+        "collapsed": "./icons/Folder_16x.svg",
+        "expanded": "./icons/FolderOpen_16x.svg"
+      },
+      "named_directory_icons": {
+        "properties": {
+          "collapsed": "./icons/Property_16x.svg",
+          "expanded": "./icons/Property_16x.svg"
+        },
+        "references": {
+          "collapsed": "./icons/Reference_16x.svg",
+          "expanded": "./icons/Reference_16x.svg"
+        },
+        "rootFolder": {
+          "collapsed": "./icons/SpecialFolder_16x.svg",
+          "expanded": "./icons/SpecialFolderOpen_16x.svg"
+        },
+        "wwwroot": {
+          "collapsed": "./icons/WebFolder_16x.svg",
+          "expanded": "./icons/WebFolderOpen_16x.svg"
+        }
+      },
+      "file_stems": {
+        "mak": "makefile",
+        "make": "makefile",
+        "makefile": "makefile",
+        "package.json": "nodejs",
+        "androidmanifest.xml": "androidfile",
+        "license": "certificate",
+        "license.md": "certificate",
+        "license.md.rendered": "certificate",
+        "license.txt": "certificate",
+        ".editorconfig": "configurationfile",
+        "dub.sdl": "cppatlwebservice",
+        ".gitignore": "gitlogo",
+        ".gitconfig": "gitlogo",
+        ".gitattributes": "gitlogo",
+        ".gitmodules": "gitlogo",
+        ".gitkeep": "gitlogo",
+        ".jscsrc": "jsonscript",
+        ".jshintrc": "jsonscript",
+        ".babelrc": "jsonscript",
+        "CMakeLists.txt": "makefile",
+        "cmakelists.txt": "makefile",
+        "gnumakefile": "makefile",
+        "web.debug.config": "nextdocument",
+        "web.release.config": "nextdocument",
+        ".jshintignore": "settingsfile",
+        "procfile": "settingsfile",
+        ".buildignore": "settingsfile",
+        "tsconfig.json": "ts-filesenode",
+        "tslint.json": "ts-filesenode"
+      },
+      "file_suffixes": {
+        "c": "cfile-color",
+        "cmake": "makefile",
+        "make": "makefile",
+        "mk": "makefile",
+        "pdf": "pdffile",
+        "indd": "adobeindesign",
+        "indl": "adobeindesign",
+        "indt": "adobeindesign",
+        "inml": "adobeindesign",
+        "ai": "adobeillustrator",
+        "psb": "adobephotoshop",
+        "psd": "adobephotoshop",
+        "exe": "application",
+        "aac": "audioon",
+        "mp3": "audioon",
+        "flac": "audioon",
+        "m4a": "audioon",
+        "wma": "audioon",
+        "aiff": "audioon",
+        "asp": "aspxfile",
+        "aspx": "aspxfile",
+        "asm": "assemblersourcefile",
+        "s": "assemblersourcefile",
+        "styl": "buildstyle",
+        "cc": "cfile-color",
+        "cpp": "cpp",
+        "cxx": "cpp",
+        "h": "cppheaderfile",
+        "hpp": "cppheaderfile",
+        "cs": "cs",
+        "csx": "cs",
+        "cert": "certificate",
+        "cer": "certificate",
+        "crt": "certificate",
+        "config": "configurationfile",
+        "conf": "configurationfile",
+        "cmd": "console",
+        "sh": "console",
+        "bat": "console",
+        "ps1": "console",
+        "vcxproj": "cppapplication",
+        "csproj": "csapplication",
+        "cur": "cursorfile",
+        "sql": "database",
+        "mdb": "database",
+        "sqlite": "database",
+        "pdb": "database",
+        "vsix": "extension",
+        "manifest": "extensionmanagermanifest",
+        "resx": "filegroup",
+        "fs": "fs",
+        "fsproj": "fsapplication",
+        "woff": "font",
+        "woff2": "font",
+        "ttf": "font",
+        "eot": "font",
+        "suit": "font",
+        "otf": "font",
+        "bmap": "font",
+        "fnt": "font",
+        "odttf": "font",
+        "ttc": "font",
+        "font": "font",
+        "fonts": "font",
+        "sui": "font",
+        "ntf": "font",
+        "mrf": "font",
+        "htm": "htmlfile",
+        "html": "htmlfile",
+        "ico": "image",
+        "png": "image",
+        "jpeg": "image",
+        "jpg": "image",
+        "gif": "image",
+        "svg": "image",
+        "tif": "image",
+        "tiff": "image",
+        "ami": "image",
+        "apx": "image",
+        "bmp": "image",
+        "bpg": "image",
+        "brk": "image",
+        "dds": "image",
+        "dng": "image",
+        "eps": "image",
+        "exr": "image",
+        "fpx": "image",
+        "gbr": "image",
+        "img": "image",
+        "jbig2": "image",
+        "jb2": "image",
+        "jng": "image",
+        "jxr": "image",
+        "pbm": "image",
+        "pgf": "image",
+        "pic": "image",
+        "raw": "image",
+        "webp": "image",
+        "map": "imagemapfile",
+        "jade": "jadescript",
+        "jar": "jarfile",
+        "java": "javafile",
+        "jsp": "javafile",
+        "coffee": "jscoffeescript",
+        "json": "jsonscript",
+        "graphql": "jsonscript",
+        "js": "jsscript",
+        "ejs": "jsscript",
+        "esx": "jsscript",
+        "jsx": "jsxscript",
+        "pub": "key",
+        "key": "key",
+        "pem": "key",
+        "asc": "key",
+        "less": "lessstylesheet",
+        "lib": "library",
+        "bib": "library",
+        "lock": "lock",
+        "ics": "mail",
+        "mailmap": "mail",
+        "nmake": "makefile",
+        "master": "masterpage",
+        "webm": "media",
+        "mkv": "media",
+        "flv": "media",
+        "f4v": "media",
+        "vob": "media",
+        "ogv": "media",
+        "ogg": "media",
+        "gifv": "media",
+        "avi": "media",
+        "mov": "media",
+        "qt": "media",
+        "wmv": "media",
+        "yuv": "media",
+        "rm": "media",
+        "rmvb": "media",
+        "mp4": "media",
+        "m4v": "media",
+        "mpg": "media",
+        "mp2": "media",
+        "mpeg": "media",
+        "mpe": "media",
+        "mpv": "media",
+        "m2v": "media",
+        "accdb": "officeaccess2013logo",
+        "accda": "officeaccess2013logo",
+        "accde": "officeaccess2013logo",
+        "xsl": "xslttransformfile",
+        "xsls": "officeexcel2013logo",
+        "ppt": "officepowerpoint2013logo",
+        "pptx": "officepowerpoint2013logo",
+        "mpd": "officeproject2013logo",
+        "mpp": "officeproject2013logo",
+        "mpt": "officeproject2013logo",
+        "vsd": "officevisio2013logo",
+        "vsdx": "officevisio2013logo",
+        "doc": "officeword2013logo",
+        "docx": "officeword2013logo",
+        "cshtml": "parameter",
+        "razor": "parameter",
+        "php": "phpfile",
+        "properties": "property",
+        "prop": "property",
+        "props": "property",
+        "pug": "pugscript",
+        "py": "py",
+        "rb": "rb-filesenode",
+        "rs": "rustfile",
+        "rlib": "rustfile",
+        "sass": "sassstylesheet",
+        "scss": "sassstylesheet",
+        "settings": "settings",
+        "asax": "settingsfile",
+        "ini": "settingsfile",
+        "dlc": "settingsfile",
+        "dll": "settingsfile",
+        "toml": "settingsfile",
+        "sitemap": "sitemapfile",
+        "css": "stylesheet",
+        "ts": "ts-filesenode",
+        "tsx": "ts-filesenode",
+        "d.ts": "ts-filesenode",
+        "xlsx": "table",
+        "xls": "table",
+        "csv": "table",
+        "txt": "text",
+        "rtf": "text",
+        "md": "textfile",
+        "md.rendered": "textfile",
+        "vbproj": "vbapplication",
+        "vdi": "virtualmachine",
+        "vbox": "virtualmachine",
+        "vbox-prev": "virtualmachine",
+        "vscodeignore": "visualstudiosettingfile",
+        "suo": "visualstudiosettingfile",
+        "sln": "visualstudiosettingfile",
+        "asmx": "webservice",
+        "url": "weburl",
+        "ascx": "webusercontrol",
+        "xml": "xmlfile",
+        "dtd": "xmlfile",
+        "iml": "xmlfile",
+        "vsixmanifest": "xmlfile",
+        "xquery": "xmlfile",
+        "xsd": "xmlschema",
+        "zip": "zipfile",
+        "tar": "zipfile",
+        "gz": "zipfile",
+        "xz": "zipfile",
+        "bzip2": "zipfile",
+        "7z": "zipfile",
+        "rar": "zipfile",
+        "tgz": "zipfile"
+      },
+      "file_icons": {
+        "default": {
+          "path": "./icons/Document_16x.svg"
+        },
+        "cfile-color": {
+          "path": "./icons/CFile_16x_color.svg"
+        },
+        "makefile": {
+          "path": "./icons/MakeFile_16x.svg"
+        },
+        "pdffile": {
+          "path": "./icons/PDFFile_16x.svg"
+        },
+        "adobeindesign": {
+          "path": "./icons/AdobeIndesign_16x.svg"
+        },
+        "adobeillustrator": {
+          "path": "./icons/AdobeIllustrator_16x.svg"
+        },
+        "adobephotoshop": {
+          "path": "./icons/AdobePhotoshop_16x.svg"
+        },
+        "application": {
+          "path": "./icons/Application_16x.svg"
+        },
+        "audioon": {
+          "path": "./icons/AudioOn_16x.svg"
+        },
+        "aspxfile": {
+          "path": "./icons/ASPXFile_16x.svg"
+        },
+        "assemblersourcefile": {
+          "path": "./icons/AssemblerSourceFile_16x.svg"
+        },
+        "buildstyle": {
+          "path": "./icons/BuildStyle_16x.svg"
+        },
+        "cpp": {
+          "path": "./icons/CPP_16x.svg"
+        },
+        "cppheaderfile": {
+          "path": "./icons/CPPHeaderFile_16x.svg"
+        },
+        "cs": {
+          "path": "./icons/CS_16x.svg"
+        },
+        "certificate": {
+          "path": "./icons/Certificate_16x.svg"
+        },
+        "configurationfile": {
+          "path": "./icons/ConfigurationFile_16x.svg"
+        },
+        "console": {
+          "path": "./icons/Console_16x.svg"
+        },
+        "cppapplication": {
+          "path": "./icons/CPPApplication_16x.svg"
+        },
+        "csapplication": {
+          "path": "./icons/CSApplication_16x.svg"
+        },
+        "cursorfile": {
+          "path": "./icons/CursorFile_16x.svg"
+        },
+        "database": {
+          "path": "./icons/Database_16x.svg"
+        },
+        "extension": {
+          "path": "./icons/Extension_16x.svg"
+        },
+        "extensionmanagermanifest": {
+          "path": "./icons/ExtensionManagerManifest_16x.svg"
+        },
+        "filegroup": {
+          "path": "./icons/FileGroup_16x.svg"
+        },
+        "fs": {
+          "path": "./icons/FS_16x.svg"
+        },
+        "fsapplication": {
+          "path": "./icons/FSApplication_16x.svg"
+        },
+        "font": {
+          "path": "./icons/Font_16x.svg"
+        },
+        "htmlfile": {
+          "path": "./icons/HTMLFile_16x.svg"
+        },
+        "image": {
+          "path": "./icons/Image_16x.svg"
+        },
+        "imagemapfile": {
+          "path": "./icons/ImageMapFile_16x.svg"
+        },
+        "jadescript": {
+          "path": "./icons/JADEScript_16x.svg"
+        },
+        "jarfile": {
+          "path": "./icons/JARFile_16x.svg"
+        },
+        "javafile": {
+          "path": "./icons/JavaFile_16x.svg"
+        },
+        "jscoffeescript": {
+          "path": "./icons/JSCoffeeScript_16x.svg"
+        },
+        "jsonscript": {
+          "path": "./icons/JSONScript_16x.svg"
+        },
+        "jsscript": {
+          "path": "./icons/JSScript_16x.svg"
+        },
+        "jsxscript": {
+          "path": "./icons/JSXScript_16x.svg"
+        },
+        "key": {
+          "path": "./icons/Key_16x.svg"
+        },
+        "lessstylesheet": {
+          "path": "./icons/LessStyleSheet_16x.svg"
+        },
+        "library": {
+          "path": "./icons/Library_16x.svg"
+        },
+        "lock": {
+          "path": "./icons/Lock_16x.svg"
+        },
+        "mail": {
+          "path": "./icons/Mail_16x.svg"
+        },
+        "masterpage": {
+          "path": "./icons/MasterPage_16x.svg"
+        },
+        "media": {
+          "path": "./icons/Media_16x.svg"
+        },
+        "officeaccess2013logo": {
+          "path": "./icons/OfficeAccess2013Logo_16x.svg"
+        },
+        "xslttransformfile": {
+          "path": "./icons/XSLTTransformFile_16x.svg"
+        },
+        "officeexcel2013logo": {
+          "path": "./icons/OfficeExcel2013Logo_16x.svg"
+        },
+        "officepowerpoint2013logo": {
+          "path": "./icons/OfficePowerPoint2013Logo_16x.svg"
+        },
+        "officeproject2013logo": {
+          "path": "./icons/OfficeProject2013Logo_16x.svg"
+        },
+        "officevisio2013logo": {
+          "path": "./icons/OfficeVisio2013Logo_16x.svg"
+        },
+        "officeword2013logo": {
+          "path": "./icons/OfficeWord2013Logo_16x.svg"
+        },
+        "parameter": {
+          "path": "./icons/Parameter_16x.svg"
+        },
+        "phpfile": {
+          "path": "./icons/PHPFile_16x.svg"
+        },
+        "property": {
+          "path": "./icons/Property_16x.svg"
+        },
+        "pugscript": {
+          "path": "./icons/PugScript_16x.svg"
+        },
+        "py": {
+          "path": "./icons/PY_16x.svg"
+        },
+        "rb-filesenode": {
+          "path": "./icons/RB_FileSENode_16x.svg"
+        },
+        "rustfile": {
+          "path": "./icons/RustFile_16x.svg"
+        },
+        "sassstylesheet": {
+          "path": "./icons/SassStyleSheet_16x.svg"
+        },
+        "settings": {
+          "path": "./icons/Settings_16x.svg"
+        },
+        "settingsfile": {
+          "path": "./icons/SettingsFile_16x.svg"
+        },
+        "sitemapfile": {
+          "path": "./icons/SitemapFile_16x.svg"
+        },
+        "stylesheet": {
+          "path": "./icons/StyleSheet_16x.svg"
+        },
+        "ts-filesenode": {
+          "path": "./icons/TS_FileSENode_16x.svg"
+        },
+        "table": {
+          "path": "./icons/Table_16x.svg"
+        },
+        "text": {
+          "path": "./icons/Text_16x.svg"
+        },
+        "textfile": {
+          "path": "./icons/TextFile_16x.svg"
+        },
+        "vbapplication": {
+          "path": "./icons/VBApplication_16x.svg"
+        },
+        "virtualmachine": {
+          "path": "./icons/VirtualMachine_16x.svg"
+        },
+        "visualstudiosettingfile": {
+          "path": "./icons/VisualStudioSettingFile_16x.svg"
+        },
+        "webservice": {
+          "path": "./icons/WebService_16x.svg"
+        },
+        "weburl": {
+          "path": "./icons/WebURL_16x.svg"
+        },
+        "webusercontrol": {
+          "path": "./icons/WebUserControl_16x.svg"
+        },
+        "xmlfile": {
+          "path": "./icons/XMLFile_16x.svg"
+        },
+        "xmlschema": {
+          "path": "./icons/XMLSchema_16x.svg"
+        },
+        "zipfile": {
+          "path": "./icons/ZipFile_16x.svg"
+        },
+        "nodejs": {
+          "path": "./icons/NodeJS_16x.svg"
+        },
+        "androidfile": {
+          "path": "./icons/AndroidFile_16x.svg"
+        },
+        "cppatlwebservice": {
+          "path": "./icons/CPPATLWebService_16x.svg"
+        },
+        "gitlogo": {
+          "path": "./icons/GitLogo_16x.svg"
+        },
+        "nextdocument": {
+          "path": "./icons/NextDocument_16x.svg"
+        }
+      }
+    }
+  ]
+}
